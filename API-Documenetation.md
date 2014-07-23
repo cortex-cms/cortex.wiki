@@ -19,11 +19,17 @@ This API is documented via Swagger. You can find this documentation at [http://a
 
 ### Categories
 
-Categories act as a nested set, living in a tree-like structure with parents and children. Our API provides both this hierarchy and a flat list of categories, with a minimum depth as an optional paramter.
+Categories act as a nested set, living in a tree-like structure with parents and children. Our API provides both this hierarchy and a flat list of categories, with a minimum depth as an optional parameter.
 
 ### Media
 
-Media covers any potential file-type to be stored in the Cortex.
+Media covers any potential file-type to be stored in or linked to by the Cortex. This includes:
+
+* Audio
+* Static Image
+* Video
+* Youtube Links
+* Documents
 
 ### Occupations
 
@@ -37,8 +43,8 @@ The posts endpoint also includes other posts-specific functionality, such as pos
 
 ### Tenants
 
-Tenants.
+Tenants are the foundation of the channel-focused distribution of Cortex, but are currently very limited in scope. This will be expanded soon.
 
 ### Users
 
-Users.
+Users are for authorization and authentication.
