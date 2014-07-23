@@ -10,7 +10,7 @@ This API is documented via Swagger. This contains specific endpoints, parameters
 
 SwaggerUI is provided at [http://docs.api.cbcortex.com/](http://docs.api.cbcortex.com). 
 
-Swagger Endpoints are available at  [http://api.cbcortex.com/api/v1/swagger_doc.json](http://api.cbcortex.com/api/v1/swagger_doc.json) and [http://dev.api.cbcortex.com/api/v1/swagger_doc.json](http://api.cbcortex.com/api/v1/swagger_doc.json). 
+Swagger Endpoints are available at  [http://api.cbcortex.com/api/v1/swagger_doc.json](http://api.cbcortex.com/api/v1/swagger_doc.json) and [http://dev.api.cbcortex.com/api/v1/swagger_doc.json](http://dev.api.cbcortex.com/api/v1/swagger_doc.json). 
 
 ## Authorization
 
