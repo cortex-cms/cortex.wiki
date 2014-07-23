@@ -8,6 +8,24 @@ This document serves as an overview of the Cortex APIs available. As Cortex is s
 
 This API is documented via Swagger. You can find this documentation at [http://api.cbcortex.com/api/v1/swagger_doc.json](http://api.cbcortex.com/api/v1/swagger_doc.json). This contains specific endpoints, parameters, and response models.
 
+## Authorization
+
+Cortex API uses OAuth2 for Authentication and Authorization. All grant types are supported. 
+
+The following scopes are available:
+
+* public - View your public information **Default**
+* view:profile - View your profile information
+* modify:profile - Make changes to your profile information
+* view:tenants - View tenants you control
+* modify:tenants - Make changes to, create and delete, tenants you control
+* view:users - View users you control
+* modify:users - Make changes to, create and delete, users you control
+* view:posts - View posts you control
+* modify:posts - Make changes to, create and delete, posts you control
+* view:media - View media you control
+* modify:media - Make changes to, create and delete, media you control
+
 ## Resources
 
 * Categories
