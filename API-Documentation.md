@@ -6,7 +6,11 @@ This document serves as an overview of the Cortex APIs available. As Cortex is s
 
 ## Swagger
 
-This API is documented via Swagger. You can find this documentation at [http://api.cbcortex.com/api/v1/swagger_doc.json](http://api.cbcortex.com/api/v1/swagger_doc.json). This contains specific endpoints, parameters, and response models.
+This API is documented via Swagger. This contains specific endpoints, parameters, and response models.
+
+SwaggerUI is provided at [http://docs.api.cbcortex.com/](http://docs.api.cbcortex.com). 
+
+Swagger Endpoints are available at  [http://api.cbcortex.com/api/v1/swagger_doc.json](http://api.cbcortex.com/api/v1/swagger_doc.json) and [http://dev.api.cbcortex.com/api/v1/swagger_doc.json](http://api.cbcortex.com/api/v1/swagger_doc.json). 
 
 ## Authorization
 
