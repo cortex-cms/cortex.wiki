@@ -1,3 +1,3 @@
-# Welcome to Cortex wiki
+# Welcome to the Cortex CMS wiki
 
-Oh boy! TBD.
+For documentation, please see https://docs.cortexcms.org
